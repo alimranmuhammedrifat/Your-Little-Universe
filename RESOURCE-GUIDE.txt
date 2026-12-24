@@ -1,0 +1,23 @@
+RESOURCE GUIDE — NO MAIN-CODE EDITING
+
+The website reads these paths. To replace an asset, keep the exact filename and file extension. For the photo slots, use JPG/WebP so replacement is simple.
+
+IMAGES
+- heart-01.jpg ... heart-04.jpg: replace with the four collage photos. For JPG/PNG files, change the four paths once in config.js.
+- birthday-cake.jpg: birthday scene illustration.
+- quiz-memory.png: your supplied first-conversation screenshot, already installed for Q3 wrong-answer feedback.
+- gift-chocolate.jpg / gift-icecream.jpg: gift choice artwork.
+- letter-decoration.jpg: spare letter decoration.
+
+TEXT
+- Edit resources/content/texts.txt. Preserve [section] and key names. Edit only the text after '='.
+- Letter: replace the value of letter_body.
+
+REFERENCE
+- resources/reference/heart-collage-layout-reference.png: the sample heart-collage layout you shared. It is reference-only, not displayed on the site.
+
+AUDIO
+- background-music.mp3: main music. Replace file with same name to change it.
+
+DEMO ASSETS
+The included SVG illustrations are demo artwork, not personal photos. They ensure the layout is visible before your custom assets are added.

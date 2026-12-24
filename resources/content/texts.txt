@@ -1,0 +1,73 @@
+; A LITTLE UNIVERSE OF YOU — editable content file
+; Keep section names and keys unchanged. Edit only the text after '='.
+; For a line break inside a value, write \n. Do not use '=' inside a key's value unless needed.
+
+[opening]
+heading=A Little Universe of You
+subtitle=A universe for the person I fixed for my life journey,,,,,
+button=Explore
+background_names=Trisha, Trishu, Jantu, Cutie
+
+[suspense]
+heading=জানো? আজকে না খুব স্পেশাল একজন মানুষের বার্থডে
+subtitle=👀👀👀👀
+button=Want to know who?
+
+[birthday]
+heading=Happy Birthday, ma'am😁
+subtitle=আজকের এই দিনটি এসেছিলো বলেই তুমি আমার🥰
+button=???
+
+[balloons]
+heading=Pop the balloons!
+subtitle=Tap each balloon and discover something special 💗
+message1=পৃথিবীর সবচেয়ে সুন্দর চোখগুলো তোমার😍
+message2=তোমার প্রতিটি হাসিতে আমি হারাই😵‍💫
+message3=আচ্ছা,, তোমার সামনে আমি বাংলা ভাষাও ভুলে যাই কেনো?🤔, তুমি কি ম্যাজিশিয়ান?🧐
+message4=কাছে বা দূরে যেখানেই থাকো the final line will always be: "Love you so much🥰"
+
+[quiz]
+heading=A little quiz made just for you 💗
+q1=জানো কি তোমাকে কতটা ভালোবাসি?
+q1_feedback=♾️♾️♾️মাপার মতো কোনো স্কেল এখনো আবিষ্কৃত হয়নি🤕🤕
+q2=তোমার ফেভারিট গিফট কি?
+q3=আমাদের প্রথম যেদিন কথা হয় সেদিনের কথা মনে আছে?
+q3_answer=1 December 2025
+q3_feedback="1 December 2025" The beautiful day
+q4=তোমায় যেদিন নিঃসংকোচে বলে ফেলেছিলাম সব সেদিনটির কথা মনে আছে?
+q4_answer=31 August 2026
+q4_feedback=It was 31 August 2026 জীবনের সুন্দরতম দিনগুলোর একটি
+q5=কখন তুমি সবচেয়ে Happy feel করো?
+all_correct=ok dear let's get to the next
+wrong_message=
+
+[gifts]
+heading=What gift do you want from me?
+subtitle=খুব সাবধান!!! 🤭
+option1=Unlimited Chocolate 🍫
+option2=Unlimited Ice Cream 🍦
+reveal=Congratulations! You won unlimited Chocolate & Ice cream for a lifetime😅
+saree=প্রথম জন্মদিনের একটি শাড়ি পাওনা রইলো আমার কাছে ! 😁
+
+[addiction]
+heading=তুমি কি জানো আমি যে Addicted?
+button=What?
+
+[confession]
+heading=খুবই বড় একটা নেশায় 😘
+message=আমি তোমার চোখ, তোমার কথা, হাসি, কান্না, অভিমান, রাগ সবকিছুতে আসক্ত😵‍💫
+
+[letter]
+heading=Happy birthday my love
+subtitle=A little secret letter for you 💗
+open_button=Tap to open
+letter_body=আমার হরিনচোখা প্রিয়সী,,,আজকের দিনটিতে তোমায় অনেক অনেক মিস করছি । জীবনের দীর্ঘ 21টি বছর পার হওয়ার কালে তোমার সাথে পথচলা শুরু, তাই এ বছরটি আমার জন্য স্পেশাল । 22 তম বছরে পদার্পণের শুভকামনা, আবার 21টি বছর জীবন থেকে হারিয়ে ফেলার জন্য সমবেদনা🙂 । তোমায় নিয়ে একসঙ্গে বহুদূর পথ পাড়ি দিতে চাই, অনেক দেশ ঘুরতে চাই, শুধু একসঙ্গে অনেকটা পথ চলা নয়; বরং এমনভাবে পথ চলা, যেন সেই পথের শেষটাও হয় আমাদের দুজনের জন্য কল্যাণময়। শুধু এই দুনিয়াতেই নয়; চাই, আমরা যেন একে অপরের জন্য দুনিয়া ও আখিরাত—উভয় জীবনেই কল্যাণের কারণ হতে পারি । নিজের স্বাস্থ্যের খেয়াল রাখবে, পড়াশোনায় মনযোগী থাকবে আর জীবনের শেষ পর্যন্ত আমায় ভালোবেসে যাবে😁তোমায় সবসময় হাসতে দেখতে চাই, ওই মায়াবী চোখে যেনো অশ্রু না আসে কোনোদিন । ভালোবাসি অনেক বেশি তোমায়🤕🤕🫶🫶
+reply_heading=Your reply 💌
+reply_placeholder=Write anything you want to tell me...
+reply_button=Send Me 💌
+reply_success=💗💗💗💗💗💗
+
+[final]
+message=Love you sooooo much জান্টুশ and missing you on this special day.
+reply_placeholder=Do you miss it too???
+reply_button=Send Me 💌

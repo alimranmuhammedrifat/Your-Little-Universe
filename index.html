@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8e5f0"><meta name="description" content="A little universe made just for you.">
+  <title>A Little Universe of You 💗</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="stars" aria-hidden="true" id="stars"></div><div class="cute-decor" id="cute-decor" aria-hidden="true"></div><div class="cursor-glitter" id="cursor-glitter" aria-hidden="true"></div>
+  <main id="app" class="app">
+    <section class="scene active" id="scene-opening"><div class="ghost-names" id="ghost-names"></div><div class="scene-inner hero"><p class="eyebrow">A tiny universe, made with love</p><div class="orbit" aria-hidden="true"><i>✦</i><i>♡</i><i>✧</i></div><h1 data-text="opening.heading">A Little Universe of You</h1><p class="subtitle" data-text="opening.subtitle"></p><button class="primary" data-next="suspense" data-text="opening.button">Explore</button></div></section>
+    <section class="scene" id="scene-suspense"><div class="scene-inner"><div class="moon">☾</div><p class="eyebrow">A little secret is waiting...</p><h1 data-text="suspense.heading"></h1><p class="subtitle" data-text="suspense.subtitle"></p><button class="primary" data-next="birthday" data-text="suspense.button"></button></div></section>
+    <section class="scene" id="scene-birthday"><div class="scene-inner birthday"><div class="cake-wrap"><img id="cake-image" class="scene-art" alt="Dreamy birthday cake illustration"><div class="cake-glow"></div></div><p class="eyebrow">Today, the stars are celebrating you</p><h1 data-text="birthday.heading"></h1><p class="subtitle" data-text="birthday.subtitle"></p><button class="primary" data-next="balloons" data-text="birthday.button"></button><div class="confetti" id="confetti"></div></div></section>
+    <section class="scene" id="scene-balloons"><div class="scene-inner wide"><p class="eyebrow">A little appreciation, one pop at a time</p><h1 data-text="balloons.heading"></h1><p class="subtitle" data-text="balloons.subtitle"></p><div class="balloon-grid" id="balloon-grid">
+      <button class="balloon-card" data-balloon="1" aria-label="Pop balloon one"><span class="balloon pink">♡</span><span class="balloon-hint">tap to pop</span><span class="balloon-message"></span></button>
+      <button class="balloon-card" data-balloon="2" aria-label="Pop balloon two"><span class="balloon lilac">✦</span><span class="balloon-hint">tap to pop</span><span class="balloon-message"></span></button>
+      <button class="balloon-card" data-balloon="3" aria-label="Pop balloon three"><span class="balloon peach">✧</span><span class="balloon-hint">tap to pop</span><span class="balloon-message"></span></button>
+      <button class="balloon-card" data-balloon="4" aria-label="Pop balloon four"><span class="balloon blue">♡</span><span class="balloon-hint">tap to pop</span><span class="balloon-message"></span></button>
+    </div><p class="micro-note" id="balloon-progress">0 / 4 popped</p><button class="primary hidden" id="to-quiz">Continue ✨</button></div></section>
+    <section class="scene" id="scene-quiz"><div class="scene-inner quiz-wrap"><p class="eyebrow">Let's see what you remember</p><h1 data-text="quiz.heading"></h1><form id="quiz-form" class="quiz-card"><div class="progress-line"><span id="quiz-progress"></span></div><p class="question-count" id="question-count">Question 1 of 5</p><label class="question" id="question-label" for="quiz-answer"></label><textarea id="quiz-answer" rows="3" placeholder="Type your answer here..." required></textarea><div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div><img class="quiz-memory hidden" id="quiz-memory" alt="Memory from our first conversation"><button class="primary" id="quiz-next" type="submit">Submit answer</button></form><p class="micro-note">Your answers will be sent privately through the form service.</p></div></section>
+    <section class="scene" id="scene-gifts"><div class="scene-inner wide"><p class="eyebrow">A tiny gift dilemma</p><h1 data-text="gifts.heading"></h1><p class="subtitle" data-text="gifts.subtitle"></p><div class="gift-grid"><button class="gift-card" data-gift="chocolate"><img id="chocolate-image" alt="Chocolate gift illustration"><span data-text="gifts.option1"></span></button><button class="gift-card" data-gift="icecream"><img id="icecream-image" alt="Ice cream gift illustration"><span data-text="gifts.option2"></span></button></div><div id="gift-reveal" class="reveal-panel hidden"><div class="gift-sparkle">✧ ✦ ♡</div><h2 data-text="gifts.reveal"></h2><p data-text="gifts.saree"></p><button class="primary" data-next="addiction">Next 💗</button></div></div></section>
+    <section class="scene" id="scene-addiction"><div class="scene-inner"><div class="heart-pulse">♡</div><p class="eyebrow">One more little secret...</p><h1 data-text="addiction.heading"></h1><button class="primary" data-next="confession" data-text="addiction.button"></button></div></section>
+    <section class="scene" id="scene-confession"><div class="scene-inner wide"><p class="eyebrow">A little piece of my heart</p><h1 data-text="confession.heading"></h1><p class="confession-text" data-text="confession.message"></p><div class="heart-collage" id="heart-collage"><div class="heart-shape"><img id="heart-img-1" alt="Memory photo one"><img id="heart-img-2" alt="Memory photo two"><img id="heart-img-3" alt="Memory photo three"><img id="heart-img-4" alt="Memory photo four"></div><span class="heart-center">♡</span></div><p class="micro-note">A few memories, held close.</p><button class="primary" data-next="letter">A little more... 💌</button></div></section>
+    <section class="scene" id="scene-letter"><div class="scene-inner letter-wrap"><p class="eyebrow">Something I wanted you to read</p><h1 data-text="letter.heading"></h1><p class="subtitle" data-text="letter.subtitle"></p><div class="envelope" id="envelope"><div class="envelope-flap"></div><div class="envelope-letter"><div class="letter-copy" id="letter-copy"></div></div><div class="envelope-seal">♡</div></div><button class="primary" id="open-letter" data-text="letter.open_button"></button><button class="text-button hidden" id="letter-next">One last thing →</button></div></section>
+    <section class="scene final-scene" id="scene-final"><div class="scene-inner final-inner"><p class="final-message" data-text="final.message">Love you sooooo much jantush and missing you on this special day.</p><form id="reply-form" class="final-reply"><textarea name="reply" id="reply-text" rows="4" data-placeholder="final.reply_placeholder" aria-label="Your reply" required></textarea><input type="hidden" name="_subject" value="A reply from the birthday website"><button class="primary" type="submit" data-text="final.reply_button">Send Reply 💌</button><p id="reply-status" class="form-status" aria-live="polite"></p></form><button class="primary scene11-entry" id="scene11-entry">One more surprise →</button></div></section>
+
+    <section class="scene video-gift-scene" id="scene-video-gift">
+      <div class="scene-inner">
+        <p class="eyebrow">A little surprise, just for you</p>
+        <h1>One last little gift 💗</h1>
+        <p class="subtitle">Tap the gift to unwrap your surprise.</p>
+        <button class="video-gift-box" id="video-gift-open" type="button" aria-label="Open your surprise gift">
+          <span class="gift-box-lid"></span><span class="gift-box-body">🎁</span><span class="gift-box-ribbon"></span>
+          <span class="gift-box-hint">Tap to open</span>
+        </button>
+        <div class="video-reveal hidden" id="video-reveal">
+          <video id="scene11-video" controls playsinline preload="metadata"></video>
+          <button class="text-button hidden" id="scene11-play" type="button">▶ Play video</button>
+          <p class="video-help">Your special video surprise 💗</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="music-player" id="music-player"><button id="music-toggle" aria-label="Play background music">▶</button><div class="music-meta"><strong>Our little soundtrack</strong><span id="music-state">Tap to play</span></div><button id="music-volume" aria-label="Mute music">♫</button></div>
+  <audio id="background-music" loop preload="metadata"></audio><audio id="celebration-audio" preload="auto"></audio><div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script><script src="script.js"></script>
+</body></html>
