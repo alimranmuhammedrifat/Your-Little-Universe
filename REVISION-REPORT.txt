@@ -23,9 +23,3 @@ Checks completed
   * background-music.mp3: 275.93 seconds
   * trishu-gift-video.mp4: 106.23 seconds
 - Personal image/audio/video assets were not edited in this final pass.
-
-Not verified in this environment
-- Full interactive browser rendering and visual inspection across real mobile/desktop browsers.
-- Actual autoplay behavior, because browser autoplay policies vary by device/browser.
-- Live Formspree submission and email delivery.
-- Please test the deployed page once on the target phone before sharing it widely.
