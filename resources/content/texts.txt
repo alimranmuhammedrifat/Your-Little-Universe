@@ -4,18 +4,18 @@
 
 [opening]
 heading=A Little Universe of You
-subtitle=A universe for the person I fixed for my life journey,,,,,
+subtitle=For the person I’ve chosen to share my life’s journey with...
 button=Explore
 background_names=Trisha, Trishu, Jantu, Cutie
 
 [suspense]
-heading=জানো? আজকে না খুব স্পেশাল একজন মানুষের বার্থডে
+heading=জানো? আজকের দিনটা যে একজনের কারণে স্পেশাল?
 subtitle=👀👀👀👀
 button=Want to know who?
 
 [birthday]
-heading=It's you my love🫵🫵🫶🫶
-subtitle=Happy Birthday, ma'am😁
+heading=It's you ma'am🫵🫵
+subtitle=🥳🥳🫶🫶Happy Birthday, my love🫶🫶🥳🥳
 button=???
 
 [balloons]
@@ -46,11 +46,11 @@ heading=What gift do you want from me?
 subtitle=খুব সাবধান!!! 🤭
 option1=Unlimited Chocolate 🍫
 option2=Unlimited Ice Cream 🍦
-reveal=Congratulations! You won unlimited Chocolate & Ice cream for a lifetime dear😅
+reveal=Congratulations! You won unlimited Chocolate & Ice cream for a lifetime kitty😘
 saree=প্রথম জন্মদিনের একটি শাড়ি পাওনা রইলো আমার কাছে ! 😁
 
 [addiction]
-heading=আমি যে Addicted জান?
+heading=আমি যে Addicted জানো?
 button=What?
 
 [confession]
@@ -59,15 +59,15 @@ message=আমি তোমার চোখ, তোমার কথা, হা�
 
 [letter]
 heading=Happy birthday my love
-subtitle=A little secret letter for you 💗
+subtitle=A little piece of love for you 💗
 open_button=Tap to open
-letter_body=আমার হরিনচোখা প্রিয়সী,,,আজকের দিনটিতে তোমায় অনেক অনেক মিস করছি । জীবনের দীর্ঘ 21টি বছর পার হওয়ার কালে তোমার সাথে পথচলা শুরু, তাই এ বছরটি আমার জন্য স্পেশাল । 22 তম বছরে পদার্পণের শুভকামনা, আবার 21টি বছর জীবন থেকে হারিয়ে ফেলার জন্য সমবেদনা🙂 । তোমায় নিয়ে একসঙ্গে বহুদূর পথ পাড়ি দিতে চাই, অনেক দেশ ঘুরতে চাই, শুধু একসঙ্গে অনেকটা পথ চলা নয়; বরং এমনভাবে পথ চলা, যেন সেই পথের শেষটাও হয় আমাদের দুজনের জন্য কল্যাণময়। শুধু এই দুনিয়াতেই নয়; চাই, আমরা যেন একে অপরের জন্য দুনিয়া ও আখিরাত—উভয় জীবনেই কল্যাণের কারণ হতে পারি । নিজের স্বাস্থ্যের খেয়াল রাখবে, পড়াশোনায় মনযোগী থাকবে আর জীবনের শেষ পর্যন্ত আমায় ভালোবেসে যাবে😁তোমায় সবসময় হাসতে দেখতে চাই, ওই মায়াবী চোখে যেনো অশ্রু না আসে কোনোদিন । ভালোবাসি অনেক বেশি তোমায়🤕🤕🫶🫶
-reply_heading=Your reply 💌
+letter_body=আমার হরিনচোখা প্রিয়সী,,,\n আজকের দিনটিতে তোমায় অনেক অনেক মিস করছি। জীবনের দীর্ঘ 21টি বছর পার হওয়ার কালে তোমার সাথে পথচলা শুরু, আর আজকের এই দিনটির জন্যই তোমাকে পেয়েছি তাই এ দিনটি আমার জন্য অনেক স্পেশাল। 22 তম বছরে পদার্পণের শুভকামনা, আবার 21টি বছর জীবন থেকে হারিয়ে ফেলার জন্য সমবেদনা🙂\n তোমায় নিয়ে একসঙ্গে বহুদূর পথ পাড়ি দিতে চাই, অনেক দেশ ঘুরতে চাই, শুধু একসঙ্গে অনেকটা পথ চলা নয়; বরং এমনভাবে পথ চলা, যেন সেই পথের শেষটাও হয় আমাদের দুজনের জন্য কল্যাণময়। আমরা যেন একে অপরের জন্য দুনিয়া ও আখিরাত—উভয় জীবনেই কল্যাণের কারণ হতে পারি। স্বাস্থ্যের যত্ন নিবে, পড়াশোনায় মনযোগী থাকবে আর জীবনের শেষ পর্যন্ত আমায় ভালোবেসে যাবে😁\n তোমায় নিয়ে জীবনের শেষ নিশ্বাসটি পর্যন্ত থাকতে চাই। তোমায় সবসময় হাসতে দেখতে চাই, ওই মায়াবী চোখে যেনো অশ্রু না আসে কোনোদিন । ভালোবাসি অনেক বেশি তোমায়🤕🤕🫶🫶
+reply_heading=Reply🕊️🕊️🕊️
 reply_placeholder=Write anything you want to tell me...
 reply_button=Send Me 💌
 reply_success=💗💗💗💗💗💗
 
 [final]
-message=Love you sooooo much জান্টুশ and missing you on this special day.
+message=Love you sooooo much জান্টুশ and missing you on this special day😘😘😘.
 reply_placeholder=Do you miss it too???
 reply_button=Send Me 💌
